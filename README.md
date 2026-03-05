@@ -57,4 +57,4 @@ Los resultados obtenidos permiten a Store 1:
 
 ## Cómo Ejecutar
 Clona este repositorio:
-(https://github.com/Jeduardocastel/proyecto2)
+(https://github.com/ferchi4/Proyecto_spring_2)
